@@ -1,0 +1,35 @@
+CLEANING DONE
+- Original rows: 68
+- Clean rows: 61
+- Duplicates removed: 7 records. Kept IDs 1040, 1039, 1016, 1028, 1056, 1045, and 1008; removed duplicate IDs 1062, 1068, 1066, 1063, 1064, 1065, and 1067.
+- Duplicate records were matched by client identity and matching order/revenue details. Where the retained record had a blank contact, the available contact from its duplicate was preserved (ID 1039 received the contact from ID 1068).
+- Client names and surrounding whitespace were standardized.
+- Planet names were standardized to: Betelgeuse V, Ursa Minor Beta, Santraginus V, Vogsphere, Han Wavel, and Magrathea.
+- Dates were converted to YYYY-MM-DD using the galactic calendar (for example, 2017 dates become 7417 and 2018 dates become 7418).
+- Revenue values were converted to numeric values: currency symbols, EUR labels, spaces, and decimal separators were removed/standardized. Empty revenue cells were left blank rather than guessed.
+- Status values were standardized to active or inactive (including French values and yes/no variants).
+- Missing revenue values remaining: 8. Missing contact values remain blank where the source provided no contact.
+
+ACTIVE CLIENTS TO FOLLOW UP
+These clients are marked active but their last recorded order was before the start of galactic year 7418 (7418-01-01).
+| id | Client | Planet |
+|----|--------|--------|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique Of The North | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+1. Prioritize retention and account reviews on Santraginus V and Vogsphere: they generated 246,952.27 EUR and 243,874.30 EUR respectively in 7418, the two highest planetary totals.
+2. Build tailored outreach for the five highest-revenue clients (IDs 1042, 1008, 1045, 1044, 1027). Together they generated 392,945.12 EUR, approximately 37.1% of the recorded 7418 revenue; protect these relationships with proactive check-ins.
+3. Contact the 10 active clients listed above whose last order predates 7418, with a reactivation offer and an updated needs check. Also verify the 8 blank revenue entries before using revenue-based segmentation, because their missing values should not be treated as confirmed zero revenue.
+
+NOTES
+- Revenue totals use the available numeric revenue_last_year values in the source; blank values were excluded from sums.
+- "Last year" was interpreted as galactic year 7418, as specified in the exercise.
