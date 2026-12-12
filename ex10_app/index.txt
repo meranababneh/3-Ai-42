@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Move Countdown & Task Planner</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #202638;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #4054b2;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+h2 {
+    margin-top: 0;
+    color: #4054b2;
+}
+
+.countdown {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.time-box {
+    background: #edf0ff;
+    padding: 15px 5px;
+    border-radius: 10px;
+}
+
+.time-box strong {
+    display: block;
+    font-size: 28px;
+    color: #4054b2;
+}
+
+.time-box span {
+    font-size: 12px;
+    color: #666;
+}
+
+input[type="text"] {
+    padding: 12px;
+    width: 70%;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-btn {
+    background: #4054b2;
+    color: white;
+}
+
+.delete-btn {
+    background: #ffe5e5;
+    color: #c0392b;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.task-text {
+    flex: 1;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0 8px;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #e5e7ef;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #536bd8;
+    transition: width 0.3s;
+}
+
+.empty {
+    text-align: center;
+    color: #888;
+    padding: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+    .countdown {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    input[type="text"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Move Countdown & Task Planner</h1>
+    <p class="subtitle">Get everything ready for the big move to Magrathea!</p>
+
+    <section class="card">
+        <h2>Time Until the Move</h2>
+        <p>Saturday, 16 January 2027 — 8:00 AM</p>
+
+        <div class="countdown">
+            <div class="time-box">
+                <strong id="days">0</strong>
+                <span>Days</span>
+            </div>
+
+            <div class="time-box">
+                <strong id="hours">00</strong>
+                <span>Hours</span>
+            </div>
+
+            <div class="time-box">
+                <strong id="minutes">00</strong>
+                <span>Minutes</span>
+            </div>
+
+            <div class="time-box">
+                <strong id="seconds">00</strong>
+                <span>Seconds</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Moving Tasks</h2>
+
+        <form id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+                required
+            >
+            <button class="add-btn" type="submit">Add Task</button>
+        </form>
+
+        <div class="progress-info">
+            <span>Completed Tasks</span>
+            <strong id="percentage">0% (0/0)</strong>
+        </div>
+
+        <div
+            class="progress-bar"
+            role="progressbar"
+            aria-label="Task completion"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+            id="progressBar"
+        >
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <p class="empty" id="emptyMessage">
+            No tasks yet. Add your first task!
+        </p>
+    </section>
+
+    <footer>
+        Your tasks are saved automatically in this browser.
+    </footer>
+
+</div>
+
+<script>
+
+// Move date: exactly five weeks after 12 December 2026
+const moveDate = new Date(2027, 0, 16, 8, 0, 0);
+
+// Countdown
+function updateCountdown() {
+
+    const now = new Date();
+    const difference = Math.max(0, moveDate - now);
+
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((difference / (1000 * 60)) % 60);
+    const seconds = Math.floor((difference / 1000) % 60);
+
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+    document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+    document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+}
+
+// Load saved tasks
+let tasks = [];
+
+try {
+    const savedTasks = JSON.parse(
+        localStorage.getItem("moveTasks") || "[]"
+    );
+
+    if (Array.isArray(savedTasks)) {
+        tasks = savedTasks;
+    }
+} catch (error) {
+    tasks = [];
+}
+
+// Save tasks
+function saveTasks() {
+    localStorage.setItem("moveTasks", JSON.stringify(tasks));
+}
+
+// Display tasks and update progress
+function renderTasks() {
+
+    const taskList = document.getElementById("taskList");
+    const emptyMessage = document.getElementById("emptyMessage");
+
+    taskList.innerHTML = "";
+
+    tasks.forEach((task, index) => {
+
+        const li = document.createElement("li");
+
+        if (task.completed) {
+            li.classList.add("completed");
+        }
+
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.checked = task.completed;
+
+        checkbox.addEventListener("change", function() {
+            tasks[index].completed = checkbox.checked;
+            saveTasks();
+            renderTasks();
+        });
+
+        const span = document.createElement("span");
+        span.className = "task-text";
+        span.textContent = task.text;
+
+        const deleteButton = document.createElement("button");
+        deleteButton.textContent = "Delete";
+        deleteButton.className = "delete-btn";
+
+        deleteButton.addEventListener("click", function() {
+            tasks.splice(index, 1);
+            saveTasks();
+            renderTasks();
+        });
+
+        li.appendChild(checkbox);
+        li.appendChild(span);
+        li.appendChild(deleteButton);
+
+        taskList.appendChild(li);
+    });
+
+    const total = tasks.length;
+    const completed = tasks.filter(task => task.completed).length;
+
+    const percentage = total === 0
+        ? 0
+        : Math.round((completed / total) * 100);
+
+    document.getElementById("percentage").textContent =
+        percentage + "% (" + completed + "/" + total + ")";
+
+    document.getElementById("progressFill").style.width =
+        percentage + "%";
+
+    document.getElementById("progressBar")
+        .setAttribute("aria-valuenow", percentage);
+
+    emptyMessage.hidden = total > 0;
+}
+
+// Add a new task
+document.getElementById("taskForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const input = document.getElementById("taskInput");
+    const taskText = input.value.trim();
+
+    if (taskText === "") {
+        return;
+    }
+
+    tasks.push({
+        text: taskText,
+        completed: false
+    });
+
+    saveTasks();
+    renderTasks();
+
+    input.value = "";
+    input.focus();
+});
+
+// Start the application
+updateCountdown();
+renderTasks();
+
+setInterval(updateCountdown, 1000);
+
+</script>
+
+</body>
+</html>
