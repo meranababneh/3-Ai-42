@@ -1,0 +1,59 @@
+1. SPENDING BY CATEGORY
+
+| Category | 3 months ago (€) | 2 months ago (€) | Last month (€) | Total (€) |
+|---|---:|---:|---:|---:|
+| Housing (rent) | 2,050.00 | 2,050.00 | 2,050.00 | 6,150.00 |
+| Utilities & parking | 155.40 | 162.10 | 148.60 | 466.10 |
+| Groceries | 570.95 | 847.60 | 578.60 | 1,997.15 |
+| School | 0.00 | 0.00 | 197.60 | 197.60 |
+| Health | 23.80 | 0.00 | 15.40 | 39.20 |
+| Transport | 218.40 | 262.80 | 218.40 | 699.60 |
+| Insurance | 80.00 | 80.00 | 80.00 | 240.00 |
+| Subscriptions | 120.97 | 120.97 | 153.96 | 395.90 |
+| Fitness | 45.00 | 45.00 | 45.00 | 135.00 |
+| Leisure | 232.00 | 342.90 | 72.00 | 646.90 |
+| Moving | 0.00 | 0.00 | 54.90 | 54.90 |
+| **TOTAL** | **3,496.52** | **3,911.37** | **3,614.46** | **11,022.35** |
+
+
+
+2. ANOMALIES
+
+| Date | Label | Amount (€) | Problem |
+|---|---|---:|---|
+| 3 months ago – Day 12 | STREAMGALAXY | 12.99 | The same subscription was charged twice on the same day. This may be a duplicate payment. |
+| 2 months ago – Day 14 | HYPERION SUPERMARKET | 132.40 | Two identical payments appear on the same day. One transaction should be checked for a possible duplicate charge. |
+| Last month – Day 12 | STREAMGALAXY | 15.99 and 12.99 | Two different amounts were charged by the same service on the same day. This may indicate an extra charge or a billing error. |
+| Last month – Day 14 | GALACTIC PRIME MONTHLY SUBSCRIPTION | 29.99 | This subscription appears for the first time. It should be checked to confirm that it was authorised and is still needed. |
+
+
+
+3. SAVINGS
+
+| Saving | Calculation | Gain over a year (€) |
+|---|---|---:|
+| Cancel Light City residence parking if no longer needed | €60.00 × 12 months | 720.00 |
+| Cancel Light City transport passes if no longer needed | €96.00 × 12 months | 1,152.00 |
+| Cancel Zaphod Fitness Club if it is no longer accessible or needed | €45.00 × 12 months | 540.00 |
+| **TOTAL POTENTIAL ANNUAL SAVINGS** | | **2,412.00** |
+
+
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
+| Item | Monthly amount (€) | Comment |
+|---|---:|---|
+| Rent (including charges) | 1,650.00 | New monthly rent on Magrathea. |
+| Electricity | 95.37 | Estimated from the previous three months; assumed to remain separate from rent. |
+| Groceries | 665.72 | Average monthly grocery spending. |
+| School and canteen | 110.00 | Estimated recurring canteen costs; excludes one-off stationery purchases. |
+| Health | 13.07 | Average monthly pharmacy spending. |
+| Transport (fuel and spacecar insurance) | 137.20 | Fuel average plus spacecar insurance; excludes the Light City transport pass. |
+| Home insurance | 80.00 | Existing home insurance payments. |
+| Subscriptions | 137.97 | Broadband, phone, one StreamGalaxy charge, Babel Music and Galactic Prime (pending verification). |
+| Fitness | 0.00 | Zaphod Fitness subscription cancelled. |
+| Leisure | 150.00 | Proposed monthly spending limit. |
+| Parking | 0.00 | Light City residence parking cancelled. |
+| **TOTAL MONTHLY EXPENSES** | **3,039.33** | **Estimated monthly budget.** |
+| Monthly income | 6,000.00 | Combined monthly salaries. |
+| **REMAINING BALANCE** | **2,960.67** | **Estimated amount remaining after expenses.** |
