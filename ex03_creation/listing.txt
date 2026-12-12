@@ -1,0 +1,11 @@
+ITEM 1: The Cozy Reading Chair
+- Description: A comfortable second-hand reading chair in good condition. It has a few minor signs of use but is still sturdy and comfortable.
+- Price: 35 JOD
+
+ITEM 2: The Compact Coffee Table
+- Description: A small wooden coffee table in good condition. It has a few light scratches but is still practical and useful.
+- Price: 20 JOD
+
+ITEM 3: The Elegant Desk Lamp
+- Description: A simple and practical desk lamp in good working condition. It provides good lighting for reading or studying.
+- Price: 8 JOD
