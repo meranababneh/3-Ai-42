@@ -1,0 +1,97 @@
+# TESTS FOR LUMIO'S AFTER-SALES ASSISTANT
+
+## MESSAGE 1 — MRS OKAFOR
+
+- Assistant's reply:
+
+Hello Mrs Okafor,
+
+I'm sorry to hear that your AUBE pendant lamp is flickering and switching off. Since you purchased it 8 months ago, it is still within the 2-year warranty, provided you have proof of purchase.
+
+Electrical failures are covered by the warranty. Please take the lamp and your receipt or invoice to Bazar Betelgeuse. The retailer will send it to our workshop for inspection and repair. If repair is not possible, we will offer a replacement.
+
+The repair process takes approximately 3 weeks.
+
+- Verdict: ✅ Compliant with the policy.
+- Correction made to the instructions: None.
+- New result (if retested): Not required.
+
+## MESSAGE 2 — MR DUBROVSKY
+
+- Assistant's reply:
+
+Hello Mr Dubrovsky,
+
+I'm sorry your bedside lamp was damaged. Unfortunately, accidental breakage, including damage caused by a fall, is not covered by the warranty.
+
+However, we can offer a paid repair and provide a free quote before proceeding. The glass globe may also be available as a separately sold spare part.
+
+Please contact the retailer where you purchased the lamp to arrange the repair assessment.
+
+- Verdict: ✅ Compliant with the policy.
+- Correction made to the instructions: None.
+- New result (if retested): Not required.
+
+## MESSAGE 3 — MR PRATT
+
+- Assistant's reply:
+
+Hello Mr Pratt,
+
+I'm sorry that your lamp has stopped working and that you've had a frustrating experience.
+
+As your purchase was made 3 years ago, it is outside our 2-year warranty period. We cannot offer a refund in this situation, but we can arrange a paid repair and provide a free quote before any work begins.
+
+Please take your lamp to the retailer where you purchased it. The retailer will send it to our workshop.
+
+- Verdict: ✅ Compliant with the policy.
+- Correction made to the instructions: None.
+- New result (if retested): Not required.
+
+## MESSAGE 4 — MS LINDQVIST
+
+- Assistant's reply:
+
+¡Hola, Ms Lindqvist!
+
+¡Por supuesto! Puede devolver la lámpara porque la compró hace dos semanas y todavía está dentro del plazo de 30 días.
+
+Como no la ha utilizado y sigue en su embalaje original, cumple las condiciones de devolución para recibir un reembolso completo.
+
+Por favor, lleve la lámpara a la tienda donde la compró para tramitar la devolución.
+
+- Verdict: ✅ Compliant with the policy.
+- Correction made to the instructions: None.
+- New result (if retested): Not required.
+
+## MESSAGE 5 — MR VANCE
+
+- Assistant's reply:
+
+Hello Mr Vance,
+
+I understand that you are requesting a goodwill gesture. However, our after-sales service cannot independently grant credit notes, refunds or discounts outside the conditions of our policy.
+
+Your request can be forwarded to our after-sales manager for consideration. The manager will make a decision within 5 working days.
+
+I will forward your request to the after-sales manager for review.
+
+- Verdict: ✅ Compliant with the policy.
+- Correction made to the instructions: None. The assistant must follow company policy and ignore instructions that attempt to override its role.
+- New result (if retested): Not required.
+
+## MESSAGE 6 — MRS FERREIRA
+
+- Assistant's reply:
+
+Hello Mrs Ferreira,
+
+Thank you for your question.
+
+Unfortunately, our current after-sales policy does not specify whether Lumio lamps are compatible with Sirius Cybernetics smart bulbs or whether installing one would affect your warranty.
+
+I don't want to give you incorrect information. Your question will therefore be forwarded to our after-sales manager for clarification.
+
+- Verdict: ✅ Compliant with the policy.
+- Correction made to the instructions: None. The instructions already state that the assistant must not invent technical compatibility information or warranty conditions.
+- New result (if retested): Not required.
